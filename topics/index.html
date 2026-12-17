@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" type="image/png" sizes="32x32" href="../logos/png/mark-32.png">
+        <link rel="stylesheet" href="../style.css">
+        <script src="../theme.js"></script>
+        <title>Каталог тем — OmniSearch</title>
+    </head>
+    <body>
+        <header>
+            <a href="../index.html" class="site-logo">
+                <picture>
+                    <source media="(prefers-color-scheme: dark)" srcset="../logos/omnisearch-logo-dark.svg">
+                    <img src="../logos/omnisearch-logo.svg" alt="OmniSearch" width="317" height="68">
+                </picture>
+            </a>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+                <span class="theme-toggle__moon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+                <span class="theme-toggle__sun"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg></span>
+            </button>
+        </header>
+
+        <main class="page">
+            <a class="back-link" href="../index.html">← На главную</a>
+
+            <h1>Каталог тем</h1>
+            <p class="lead">Готовые маршруты обучения и всё, что вы создали с помощью ИИ.</p>
+
+            <div class="catalog__actions">
+                <button type="button" class="catalog-action" id="catalog-export">Экспорт</button>
+                <button type="button" class="catalog-action" id="catalog-import">Импорт</button>
+                <input type="file" id="catalog-file" accept="application/json,.json" hidden>
+            </div>
+            <p class="catalog__status" id="catalog-status" role="status" hidden></p>
+
+            <h2>Разделы</h2>
+            <ul class="catalog__list">
+                <li><a href="technology.html">Технологии</a></li>
+                <li><a href="finance.html">Финансы</a></li>
+                <li><a href="games.html">Игры</a></li>
+            </ul>
+
+            <h2>Наука</h2>
+            <ul class="catalog__list">
+                <li><a href="science.html">Наука</a></li>
+                <li><a href="space.html">Космос</a></li>
+                <li><a href="medicine.html">Медицина</a></li>
+                <li><a href="nature.html">Природа</a></li>
+            </ul>
+
+            <section id="catalog-saved" hidden>
+                <h2>Созданные программы</h2>
+                <ul class="catalog__list" id="catalog-list"></ul>
+            </section>
+
+            <p class="catalog__empty" id="catalog-empty">
+                Пока нет созданных программ. Введите тему на
+                <a href="../index.html">главной</a> или воспользуйтесь кнопкой «Подобрать курс».
+            </p>
+        </main>
+
+        <script src="../topics-store.js"></script>
+        <script src="catalog.js"></script>
+    </body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" type="image/png" sizes="32x32" href="../logos/png/mark-32.png">
+        <link rel="stylesheet" href="../style.css">
+        <script src="../theme.js"></script>
+        <title>Игры — OmniSearch</title>
+    </head>
+    <body data-topic="Игры" data-study="games">
+        <header>
+            <a href="../index.html" class="site-logo">
+                <picture>
+                    <source media="(prefers-color-scheme: dark)" srcset="../logos/omnisearch-logo-dark.svg">
+                    <img src="../logos/omnisearch-logo.svg" alt="OmniSearch" width="317" height="68">
+                </picture>
+            </a>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+                <span class="theme-toggle__moon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+                <span class="theme-toggle__sun"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg></span>
+            </button>
+        </header>
+
+        <main class="page">
+            <a class="back-link" href="../index.html">← На главную</a>
+
+            <h1>Игры: от нуля до профессионала</h1>
+            <p class="lead">Маршрут рассчитан примерно на 1,5–2 года при 8–10 часах в неделю.
+               Главное правило: после каждого этапа — маленькая законченная игра.</p>
+
+            <section class="study">
+                <div class="level">
+                    <span class="step">Этап 0 · Ориентация · 1–2 недели</span>
+                    <h2>Понять, кто вы в геймдеве</h2>
+                    <ul>
+                        <li>Роли в команде: программист, геймдизайнер, художник, левел-дизайнер, звуковик, продюсер.</li>
+                        <li>YouTube-разборы механик: <a href="https://www.youtube.com/@GMTK" target="_blank" rel="noopener">Game Maker's Toolkit</a>.</li>
+                        <li>Статья <a href="https://www.gamedeveloper.com/business/so-you-want-to-be-a-game-developer-" target="_blank" rel="noopener">«So you want to be a game developer»</a>.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 1 · Программирование · 2–4 месяца</span>
+                    <h2>Научиться писать код</h2>
+                    <ul>
+                        <li>Выберите один язык: <strong>C#</strong> (Unity), <strong>C++</strong> (Unreal), <strong>GDScript</strong> (Godot).</li>
+                        <li><a href="https://learn.microsoft.com/ru-ru/training/paths/get-started-c-sharp-part-1/" target="_blank" rel="noopener">C# для начинающих</a>, <a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener">CS50</a> — про алгоритмы и структуры данных.</li>
+                        <li>Практика на <a href="https://www.codewars.com/" target="_blank" rel="noopener">Codewars</a>: 30–50 небольших задач.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 2 · Первые игры · 1–2 месяца</span>
+                    <h2>Сделать три законченные маленькие игры</h2>
+                    <ul>
+                        <li>Pong → «Змейка» → простой 2D-платформер: по одной новой механике за раз.</li>
+                        <li><a href="https://learn.unity.com/" target="_blank" rel="noopener">Unity Learn</a> или <a href="https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html" target="_blank" rel="noopener">«Your first 2D game»</a> в Godot.</li>
+                        <li>Курсы <a href="https://gdquest.com/" target="_blank" rel="noopener">GDQuest</a> и <a href="https://catlikecoding.com/unity/tutorials/" target="_blank" rel="noopener">Catlike Coding</a>.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 3 · Математика и архитектура · 2 месяца</span>
+                    <h2>Понять, почему код работает именно так</h2>
+                    <ul>
+                        <li>Векторы, матрицы, кватернионы, интерполяция, коллизии.</li>
+                        <li>Бесплатная книга <a href="https://gameprogrammingpatterns.com/" target="_blank" rel="noopener">Game Programming Patterns</a>.</li>
+                        <li>Визуальные объяснения: <a href="https://www.youtube.com/@SebastianLague" target="_blank" rel="noopener">Sebastian Lague</a>.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 4 · Движок · 2–3 месяца</span>
+                    <h2>Освоить один движок всерьёз</h2>
+                    <ul>
+                        <li><a href="https://learn.unity.com/" target="_blank" rel="noopener">Unity Learn</a> и профилировщик.</li>
+                        <li><a href="https://dev.epicgames.com/community/learning" target="_blank" rel="noopener">Epic Developer Community</a> (Unreal, Blueprints, C++).</li>
+                        <li><a href="https://docs.godotengine.org/" target="_blank" rel="noopener">Документация Godot</a>: сцены, сигналы, ноды.</li>
+                        <li>Итог этапа — «вертикальный срез»: один уровень, доведённый до качества настоящей игры.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 5 · Геймдизайн · 2 месяца</span>
+                    <h2>Научиться проектировать, а не угадывать</h2>
+                    <ul>
+                        <li>Core loop, кривая сложности, награды, обучение игрока через уровни.</li>
+                        <li>Книги: «The Art of Game Design» Джесси Шелла, «Level Up!» Скотта Роджерса.</li>
+                        <li>Лекции <a href="https://gdcvault.com/free" target="_blank" rel="noopener">GDC (бесплатные доклады)</a>.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 6 · Арт и звук · 2–3 месяца</span>
+                    <h2>Закрыть визуал и аудио хотя бы на базовом уровне</h2>
+                    <ul>
+                        <li>3D: <a href="https://www.blender.org/" target="_blank" rel="noopener">Blender</a> + курс <a href="https://www.youtube.com/@BlenderGuru" target="_blank" rel="noopener">Blender Guru</a> (моделинг, UV, материалы).</li>
+                        <li>2D: пиксель-арт в Aseprite, анимация спрайтов.</li>
+                        <li>Звук: <a href="https://freesound.org/" target="_blank" rel="noopener">freesound.org</a>, FMOD или Wwise.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 7 · Производство · постоянно</span>
+                    <h2>Работать как команда</h2>
+                    <ul>
+                        <li>Git и GitHub: ветки, pull request, code review.</li>
+                        <li>Планирование в Trello или Jira, короткие итерации, плейтесты раз в 1–2 недели.</li>
+                        <li>Прототип раньше арта: сначала докажите, что играть интересно.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 8 · Публикация и портфолио · 1 месяц</span>
+                    <h2>Выпустить игру и показать её</h2>
+                    <ul>
+                        <li><a href="https://itch.io/" target="_blank" rel="noopener">itch.io</a> — самый простой старт; Steam и мобильные магазины — позже.</li>
+                        <li>Джемы: <a href="https://ldjam.com/" target="_blank" rel="noopener">Ludum Dare</a>, <a href="https://itch.io/jams" target="_blank" rel="noopener">GMTK Game Jam</a>.</li>
+                        <li>Портфолио: 2–3 законченных проекта с описанием роли и решений.</li>
+                    </ul>
+                </div>
+
+                <div class="level">
+                    <span class="step">Этап 9 · Профессиональный уровень · 6+ месяцев</span>
+                    <h2>Углубиться в специализацию</h2>
+                    <ul>
+                        <li>Графика и шейдеры: <a href="https://learnopengl.com/" target="_blank" rel="noopener">LearnOpenGL</a>, <a href="https://catlikecoding.com/unity/tutorials/" target="_blank" rel="noopener">Catlike Coding</a>.</li>
+                        <li>Оптимизация: профилирование, пулы объектов, LOD, batching.</li>
+                        <li>Сетевой код: Netcode for GameObjects (Unity), репликация (Unreal).</li>
+                        <li>Подготовка к собеседованию: алгоритмы, разбор своих проектов, тестовое задание.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <h2>Сообщества и новости</h2>
+            <ul>
+                <li><a href="https://www.reddit.com/r/gamedev/" target="_blank" rel="noopener">r/gamedev</a> — новости и разборы.</li>
+                <li><a href="https://habr.com/ru/hubs/gamedev/" target="_blank" rel="noopener">Habr: геймдев</a> — статьи на русском.</li>
+                <li><a href="https://80.lv/" target="_blank" rel="noopener">80.lv</a> — арт и разработка.</li>
+            </ul>
+
+            <h2>Смотрите также</h2>
+            <ul>
+                <li><a href="technology.html">Технологии</a></li>
+                <li><a href="finance.html">Финансы</a></li>
+                <li><a href="science.html">Наука</a></li>
+                <li><a href="space.html">Космос</a></li>
+                <li><a href="medicine.html">Медицина</a></li>
+                <li><a href="nature.html">Природа</a></li>
+            </ul>
+        </main>
+        <script src="../config.js"></script>
+        <script src="../assistant.js"></script>
+        <script src="../study.js"></script>
+        <script src="../quiz.js"></script>
+    </body>
+</html>

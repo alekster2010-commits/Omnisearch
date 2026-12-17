@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="OmniSearch">
+  <title>OmniSearch</title>
+  <g fill="none" stroke="#24205E" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M39.43 62.78 L22 30 L45 46 L64 12 L83 46 L106 30 L88.57 62.78 A30 30 0 0 0 39.43 62.78 Z" fill="#24205E"/>
+    <path d="M39.43 62.78 L22 30 L45 46 L64 12 L83 46 L106 30 L88.57 62.78"/>
+    <circle cx="64" cy="80" r="30"/>
+  </g>
+  <circle cx="22" cy="27.5" r="3.6" fill="#24205E"/><circle cx="64" cy="9.5" r="3.6" fill="#24205E"/><circle cx="106" cy="27.5" r="3.6" fill="#24205E"/>
+</svg>
